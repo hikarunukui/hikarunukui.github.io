@@ -21,3 +21,7 @@ Other website: [Reseachmap](https://researchmap.jp/hikarunukui?lang=en), [Google
   <summary>abstract</summary>
   Incumbents often serve as critical gatekeepers in the recruitment of new candidates and may even designate their successors upon retirement. Some existing research indicates that the gender of gatekeepers is likely to affect the recruitment of female candidates, a dynamic of particular concern in countries like Japan, where political offices are predominantly held by men. However, it remains unclear whether the underrepresentation of women stems from male incumbents actively discriminating against female candidates during the recruitment process. Through a survey experiment involving over 7000 elected local politicians in Japan, we examine gender biases in the successor selection process and attitudes toward female candidacy. Contrary to our expectations, the results reveal that local politicians, irrespective of their own gender, are more inclined to nominate women over men as their successors. They also believe that these female candidates would receive support from their local constituencies. These findings suggest that the selection practices of incumbents may not significantly contribute to the underrepresentation of women in politics.
   </details>
+
+## Conference / workshop
+- "Investing in Discontent: Electoral Consequences of Railway Closure." JSQPS 2026, MPSA 2026, EPSS 2026.
+- "Railroad to Unity or Divide: Evidence from High-Speed Rail Expansion in Spain." JSQPS 2026.
